@@ -1,0 +1,206 @@
+.home {
+  font-family: sans-serif;
+}
+
+/* HERO SECTION */
+.home-hero {
+  min-height: 60vh;
+  background: linear-gradient(to right, #1f2937, #111827);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+.home-hero-content {
+  max-width: 600px;
+}
+
+.home-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 15px 0;
+}
+
+.home-hero-content p {
+  margin: 0;
+  margin-top: 10px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.home-hero-image-wrap {
+  flex-shrink: 0;
+}
+
+.home-hero-image {
+  width: 350px;
+  max-width: 100%;
+}
+
+/* GENERIC SECTION */
+.home-section {
+  padding: 50px 30px;
+}
+
+/* CATEGORIES */
+.home-categories h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.home-category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.home-category-card {
+  text-align: center;
+  padding: 20px;
+  background-color: #f3f4f6;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #111827;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(15, 23, 42, 0.12);
+}
+
+/* FEATURED */
+.home-featured {
+  margin-top: 20px;
+  background-color: #111827;
+  color: #fff;
+  text-align: center;
+}
+
+.home-featured h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.home-featured p {
+  margin-top: 0;
+  opacity: 0.85;
+}
+
+/* CTA */
+.home-cta {
+  background-color: #fbbf24;
+  text-align: center;
+}
+
+.home-cta h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.home-cta p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.btn-primary,
+.btn-secondary,
+.btn-dark {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  margin-top: 25px;
+  background-color: #fbbf24;
+  color: #111827;
+}
+
+.btn-secondary {
+  margin-top: 20px;
+  background-color: #fbbf24;
+  color: #111827;
+}
+
+.btn-dark {
+  background-color: #111827;
+  color: #fff;
+}
+
+/* HOVER STATES */
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-dark:hover {
+  filter: brightness(0.95);
+}
+
+/* 🌐 RESPONSIVE DESIGN */
+
+/* Tablets & below */
+@media (max-width: 900px) {
+    section{
+        flex-direction: column;
+    }
+    .newImg img{
+ width: 350px;
+    margin-top: 50px;
+    margin-left: 0!important;
+    }  
+  .home-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .home-hero-content {
+    max-width: 100%;
+  }
+
+  .home-hero-image-wrap {
+    order: -1; /* show image on top on mobile/tablet if you want */
+  }
+
+  .home-hero-content h1 {
+    font-size: 2.3rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .home-section {
+    padding: 35px 16px;
+  }
+
+  .home-hero {
+    padding: 25px 16px;
+    gap: 20px;
+  }
+
+  .home-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .home-hero-content p {
+    font-size: 1rem;
+  }
+
+  .home-hero-image {
+    width: 250px;
+  }
+}

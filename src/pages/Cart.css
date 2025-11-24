@@ -1,0 +1,133 @@
+.cart-page {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cart-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.cart-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  background-color: #f3f4f6;
+  border-radius: 8px;
+}
+
+.cart-clear-btn {
+  padding: 8px 16px;
+  border-radius: 5px;
+  border: none;
+  background-color: #b91c1c;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 0;
+}
+
+.cart-item-image-wrap {
+  flex-shrink: 0;
+}
+
+.cart-item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.cart-item-title {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.cart-item-price {
+  margin: 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.cart-item-actions {
+  display: flex;
+  align-items: center;
+}
+
+.cart-remove-btn {
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  background-color: #dc2626;
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.cart-link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.cart-link:hover {
+  text-decoration: underline;
+}
+
+.cart-footer-link {
+  margin-top: 20px;
+}
+
+/* 🌐 Responsive behaviour */
+
+/* On small screens: stack image, details, and actions */
+@media (max-width: 640px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item-image {
+    width: 100px;
+    height: 100px;
+  }
+
+  .cart-summary {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-clear-btn {
+    align-self: flex-start;
+  }
+}
+
+/* On medium screens: tighter layout */
+@media (max-width: 900px) {
+  .cart-page {
+    padding: 15px;
+  }
+}
